@@ -28,18 +28,6 @@ The last version compatible with OS X 10.6 is 0.31
 
 Please see the [Checksums page](Checksums).
 
-## Documentation
-
-[FAQ](FAQ)
-
-[Srt File Format](Srt File Format)
-
-[Chapter Text Format](Chapter Text Format)
-
-[Release Notes](Release Notes)
-
-[Subtitles Guide](Subtitles Guide)
-
 ## IRC
 
 The official channel is on irc.libera.chat, channel #subler . Please be reasonable, this is a free project worked on by one person in his spare time.
