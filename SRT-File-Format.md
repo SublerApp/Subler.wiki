@@ -28,6 +28,6 @@ and two line of text at bottom.
 * <b> bold
 * <i> italic
 * <u> underlined
-* <font color="#ffccee">
+* `<font color="#ffccee">`
 * X1:0 means the subtitle is aligned to the top of the video
 * !!! means a forced subtitle
