@@ -1,8 +1,6 @@
 # Srt example #
 
 ```
-#!
-
 1
 00:00:02,600 --> 00:00:06,600 X1:0 !!!
 <font color="#ffff00">Yellow Forced Text</font>
