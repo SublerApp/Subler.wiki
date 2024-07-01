@@ -64,7 +64,7 @@ Then, to convert VobSub to Tx3g subtitles you can follow the following steps:
 
 Now you have your subtitle track in a text-based file that you can export in a srt file for edition. It's advised to do it in order to copy your text in a word processor and run a spelling and grammatical check to fix the OCR errors.
 
-When it's done, save your file in the same .srt file format (check "here":https://bitbucket.org/galad87/subler/wiki/Srt%20File%20Format for the details) and re-import it by dragging and dropping it in the Subler window. You can delete the previous version of the track in order to only keep the fixed one.
+When it's done, save your file in the same .srt file format (check https://github.com/SublerApp/Subler/wiki/SRT-File-Format for the details) and re-import it by dragging and dropping it in the Subler window. You can delete the previous version of the track in order to only keep the fixed one.
 
 ## 2.2 Subtitle track options
 
@@ -84,7 +84,7 @@ e.g. set all your audio tracks to alternate group 1 and all your subtitles to al
 
 We have 3 possible values for this option:
 1. No : This is a regular subtitle track. When watching the movie, if the subtitles are turned off, no subtitle form this track will show up.
-2. Some samples are forced : Forced subtitles are included in this regular subtitle track. If the subtitles are turned off, only the subtitles marked as forced (with the 3 exclamations marks, as described "here":https://bitbucket.org/galad87/subler/wiki/Srt%20File%20Format) will show up.
+2. Some samples are forced : Forced subtitles are included in this regular subtitle track. If the subtitles are turned off, only the subtitles marked as forced (with the 3 exclamations marks, as described in https://github.com/SublerApp/Subler/wiki/SRT-File-Format) will show up.
 3. All samples are forced : All subtitles from this track will be considered as forced. If this option is chosen, the subtitle track won't appear in the subtitle menu of the player (because they will be always displayed) and they will show up automatically. This value is useful if you have a specific track with only the subtitles related to few scenes in a foreign language.
 
 ### 2.2.3 Forced track
