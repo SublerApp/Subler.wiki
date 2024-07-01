@@ -10,7 +10,9 @@ The main features includes:
 
 ## Requirements
 
-* macOS 10.11 or later
+* macOS 10.13 or later
+
+The last version compatible with OS X 10.11 and 10.12 is 1.7.5
 
 The last version compatible with OS X 10.10 is 1.5.8
 
