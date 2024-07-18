@@ -26,10 +26,6 @@ The last version compatible with OS X 10.6 is 0.31
 
 [Download Subler](https://github.com/SublerApp/Subler/releases)
 
-## Verify your Download with Checksums
-
-Please see the [Checksums page](Checksums).
-
 ## IRC
 
 The official channel is on irc.libera.chat, channel #subler . Please be reasonable, this is a free project worked on by one person in his spare time.
